@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contacto — Vittura</title>
+    <link rel="stylesheet" href="../assets/css/main.css">
+</head>
+<body>
+
+    <div class="menu-fijo">
+        <div class="contenedor-menu">
+            <div class="logo-vittura">
+                <a href="index.html"><span class="texto-logo">VITTURA</span></a>
+            </div>
+            <nav>
+                <ul class="lista-nav">
+                    <li><a href="index.html">Inicio</a></li>
+                    <li><a href="coches.html">Reviews</a></li>
+                    <li><a href="comunidad.html">Comunidad</a></li>
+                    <li><a href="login.html">Login</a></li>
+                    <li><a href="contacto.html">Contacto</a></li>
+                </ul>
+            </nav>
+        </div>
+    </div>
+
+    <header class="cabecera-contacto">
+        <div class="contenedor-seccion">
+            <p class="etiqueta-hero">Redacción · Colaboraciones</p>
+            <h1>Contacto Vittura</h1>
+            <p class="texto-intro-pagina">¿Tienes una corrección, quieres proponer un coche para review o sugieres un enlace para la comunidad? Usa el formulario. Al ser un proyecto estático en GitHub Pages, el mensaje no viaja a un servidor: JavaScript muestra la confirmación en pantalla para demostrar el uso de eventos del DOM.</p>
+        </div>
+    </header>
+
+    <main>
+
+        <section class="seccion-contacto-pagina">
+            <div class="contenedor-seccion">
+                <div class="layout-contacto-pagina">
+
+                    <div class="columna-info-contacto">
+                        <h2>Motivos para escribirnos</h2>
+
+                        <div class="tarjeta-motivo">
+                            <h3>Propuesta de review</h3>
+                            <p>Cuéntanos qué modelo te gustaría ver analizado: uso diario, consumo real, pros y contras.</p>
+                        </div>
+
+                        <div class="tarjeta-motivo">
+                            <h3>Corrección editorial</h3>
+                            <p>Si ves un dato técnico erróneo en una ficha o noticia, indícanos la página y el párrafo.</p>
+                        </div>
+
+                        <div class="tarjeta-motivo">
+                            <h3>Enlaces comunidad</h3>
+                            <p>Recomienda foros, canales o webs que deberían aparecer en <a href="comunidad.html">Comunidad</a>.</p>
+                        </div>
+
+                        <div class="tarjeta-motivo">
+                            <h3>Colaboración académica</h3>
+                            <p>Profesorado o compañeros del ciclo: consultas sobre el proyecto intermodular.</p>
+                        </div>
+
+                        <div class="bloque-datos-contacto">
+                            <h3>Datos de referencia (ficticios)</h3>
+                            <p><strong>Email editorial:</strong> redaccion@vittura-demo.es</p>
+                            <p><strong>Horario de respuesta:</strong> Lunes a viernes, 9:00 – 14:00</p>
+                            <p><strong>Ubicación:</strong> Proyecto formativo DAM1 — España</p>
+                        </div>
+                    </div>
+
+                    <div class="columna-form-contacto">
+                        <div class="tarjeta-contacto-ancha">
+                            <h2>Formulario de mensaje</h2>
+                            <p class="texto-ayuda-form">Los campos marcados son obligatorios. Al enviar verás el mensaje de éxito sin recargar la página.</p>
+
+                            <form id="form-contacto">
+                                <div class="campo">
+                                    <label for="nombre">Nombre completo</label>
+                                    <input type="text" id="nombre" name="nombre" required>
+                                </div>
+                                <div class="campo">
+                                    <label for="email">Correo electrónico</label>
+                                    <input type="email" id="email" name="email" required>
+                                </div>
+                                <div class="campo">
+                                    <label for="asunto">Asunto</label>
+                                    <input type="text" id="asunto" name="asunto" placeholder="Review, enlace, duda técnica...">
+                                </div>
+                                <div class="campo">
+                                    <label for="mensaje">Mensaje</label>
+                                    <textarea id="mensaje" name="mensaje" rows="7" required placeholder="Escribe con detalle para que podamos responderte mejor..."></textarea>
+                                </div>
+                                <button type="submit" id="boton-enviar" class="boton-azul">Enviar mensaje</button>
+                            </form>
+
+                            <div id="mensaje-exito" class="mensaje-exito"></div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <section class="seccion-alterna seccion-extra-contacto">
+            <div class="contenedor-seccion">
+                <div class="cabecera-seccion">
+                    <h2>Antes de enviar</h2>
+                    <p>Consejos para que tu mensaje sea útil.</p>
+                </div>
+                <div class="grid-consejos">
+                    <div class="caja-consejo">
+                        <h3>Sé concreto</h3>
+                        <p>Indica modelo, año y versión si hablas de un coche.</p>
+                    </div>
+                    <div class="caja-consejo">
+                        <h3>Un tema por mensaje</h3>
+                        <p>Facilita que redacción clasifique tu consulta.</p>
+                    </div>
+                    <div class="caja-consejo">
+                        <h3>Revisa el login</h3>
+                        <p>Si quieres probar la cuenta simulada, visita la <a href="login.html">página de acceso</a>.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="pie-pagina">
+        <div class="contenedor-footer">
+            <div class="columna-footer">
+                <span class="texto-logo-footer">VITTURA</span>
+                <p>Contacto editorial</p>
+            </div>
+            <div class="columna-footer">
+                <p>&copy; 2026 Vittura. Proyecto DAM1.</p>
+                <p>Desarrollado por Javier.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="../assets/js/main.js"></script>
+</body>
+</html>

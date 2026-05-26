@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login — Vittura</title>
+    <link rel="stylesheet" href="../assets/css/main.css">
+</head>
+<body>
+
+    <div class="menu-fijo">
+        <div class="contenedor-menu">
+            <div class="logo-vittura">
+                <a href="index.html"><span class="texto-logo">VITTURA</span></a>
+            </div>
+            <nav>
+                <ul class="lista-nav">
+                    <li><a href="index.html">Inicio</a></li>
+                    <li><a href="coches.html">Reviews</a></li>
+                    <li><a href="comunidad.html">Comunidad</a></li>
+                    <li><a href="login.html">Login</a></li>
+                    <li><a href="contacto.html">Contacto</a></li>
+                </ul>
+            </nav>
+        </div>
+    </div>
+
+    <header class="cabecera-login">
+        <div class="contenedor-seccion">
+            <p class="etiqueta-hero">Club de miembros</p>
+            <h1>Acceso Vittura</h1>
+            <p class="texto-intro-pagina">Únete al club para simular una cuenta personal en este proyecto de clase. No hay servidor ni base de datos: todo ocurre en tu navegador con JavaScript. Es la misma idea que tendría una revista real con usuarios registrados, pero adaptada a GitHub Pages.</p>
+        </div>
+    </header>
+
+    <main>
+
+        <section class="seccion-login-pagina">
+            <div class="contenedor-seccion">
+                <div class="layout-login-pagina">
+
+                    <div class="columna-info-login">
+                        <h2>¿Qué obtienes al entrar?</h2>
+                        <p class="texto-bloque">En una versión futura del portal podrías guardar reviews favoritas, seguir autores y comentar fichas. En esta entrega demostramos solo la interfaz y la lógica de sesión simulada.</p>
+
+                        <div class="lista-beneficios">
+                            <div class="item-beneficio">
+                                <span class="num-beneficio">01</span>
+                                <div>
+                                    <h3>Perfil personalizado</h3>
+                                    <p>Saludo con tu nombre de usuario al iniciar sesión.</p>
+                                </div>
+                            </div>
+                            <div class="item-beneficio">
+                                <span class="num-beneficio">02</span>
+                                <div>
+                                    <h3>Sin registro real</h3>
+                                    <p>Cualquier usuario y contraseña sirven: es una demo educativa.</p>
+                                </div>
+                            </div>
+                            <div class="item-beneficio">
+                                <span class="num-beneficio">03</span>
+                                <div>
+                                    <h3>Cerrar sesión</h3>
+                                    <p>El botón de logout restaura el formulario y limpia los campos.</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="caja-aviso">
+                            <strong>Nota del proyecto:</strong> Esto no guarda datos en internet. Si recargas la página después de entrar, volverás a ver el login porque no hay cookies ni backend.
+                        </div>
+                    </div>
+
+                    <div class="columna-form-login">
+                        <div class="tarjeta-login-centrada">
+                            <h2>Iniciar sesión</h2>
+                            <p class="texto-ayuda-form">Prueba con cualquier nombre. La contraseña no se valida.</p>
+
+                            <div id="formulario-login" class="caja-form-login">
+                                <form id="form-login">
+                                    <div class="campo-login">
+                                        <label for="usuario">Usuario</label>
+                                        <input type="text" id="usuario" name="usuario" placeholder="Ej: javier_motor">
+                                    </div>
+                                    <div class="campo-login">
+                                        <label for="password">Contraseña</label>
+                                        <input type="password" id="password" name="password" placeholder="Mínimo 8 caracteres (demo)">
+                                    </div>
+                                    <button type="button" id="boton-login" class="boton-azul">Entrar al club</button>
+                                </form>
+                            </div>
+
+                            <div id="zona-bienvenida" class="zona-bienvenida" style="display: none;">
+                                <p id="texto-bienvenida" class="mensaje-bienvenida">Bienvenido</p>
+                                <button type="button" id="boton-logout" class="boton-cerrar">Cerrar sesión</button>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <section class="seccion-faq-login seccion-alterna">
+            <div class="contenedor-seccion">
+                <div class="cabecera-seccion">
+                    <h2>Preguntas frecuentes</h2>
+                    <p>Dudas típicas que nos hacen en clase sobre esta parte del proyecto.</p>
+                </div>
+
+                <div class="grid-faq">
+                    <div class="item-faq">
+                        <h3>¿Es seguro?</h3>
+                        <p>No introduces datos reales sensibles. Es una maqueta: no hay cifrado ni envío a servidor.</p>
+                    </div>
+                    <div class="item-faq">
+                        <h3>¿Por qué no hay registro?</h3>
+                        <p>Haría falta PHP, Node o Firebase. En estático solo simulamos la experiencia visual.</p>
+                    </div>
+                    <div class="item-faq">
+                        <h3>¿Olvidé la contraseña?</h3>
+                        <p>En la demo no aplica. Escribe cualquier cosa y pulsa Entrar.</p>
+                    </div>
+                    <div class="item-faq">
+                        <h3>¿Quieres colaborar?</h3>
+                        <p>Escríbenos desde la <a href="contacto.html">página de contacto</a>.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="pie-pagina">
+        <div class="contenedor-footer">
+            <div class="columna-footer">
+                <span class="texto-logo-footer">VITTURA</span>
+                <p>Acceso de miembros</p>
+            </div>
+            <div class="columna-footer">
+                <p>&copy; 2026 Vittura. Proyecto DAM1.</p>
+                <p>Desarrollado por Javier.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="../assets/js/main.js"></script>
+</body>
+</html>
